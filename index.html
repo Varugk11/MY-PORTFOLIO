@@ -1,0 +1,224 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vara Lakshmi | Full‑Stack Developer</title>
+  <meta name="description" content="Full‑stack Python developer specializing in Django, REST APIs, React, and PostgreSQL." />
+  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap)" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="[kit.fontawesome.com](https://kit.fontawesome.com/82d68516a3.js)" crossorigin="anonymous" defer></script>
+</head>
+<body>
+  <header id="home" class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Go to home">VARA LAKSHMI</a>
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav id="primaryNav" class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#certs">Certifications</a>
+        <a href="#contact">Contact</a>
+
+      </nav>
+
+    </div>
+    <div class="container hero">
+      <p class="eyebrow">Full‑Stack Developer</p>
+      <h1>Hi, I’m <span>Vara Lakshmi</span><br>from India.</h1>
+      <p class="lead">I build reliable backends with Django and clean UIs with React — shipping APIs, dashboards, and data‑driven features.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn btn-outline" href="images/K_VARA_LAKSHMI (2).pdf" download>Download CV</a>
+      </div>
+    </div>
+    <div class="hero-bg" role="img" aria-label="Portfolio background image"></div>
+  </header>
+  <main>
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div class="about-photo">
+          <img src="images/mine.jpeg" alt="Portrait of Vara Lakshmi" loading="lazy">
+        </div>
+        <div>
+          <h2 class="section-title">About Me</h2>
+          <p class="muted">
+            Aspiring full‑stack Python developer skilled in Django, REST APIs, PostgreSQL, and modern front‑end tooling.
+            I enjoy turning requirements into robust services and thoughtful user experiences.
+          </p>
+          <div class="tabs">
+            <div class="tab-list" role="tablist" aria-label="About details">
+              <button class="tab active" role="tab" aria-selected="true" aria-controls="tab-skills" id="tab-skills-btn">Skills</button>
+              <button class="tab" role="tab" aria-selected="false" aria-controls="tab-experience" id="tab-experience-btn">Experience</button>
+              <button class="tab" role="tab" aria-selected="false" aria-controls="tab-education" id="tab-education-btn">Education</button>
+            </div>
+            <div id="tab-skills" class="tab-panel active" role="tabpanel" aria-labelledby="tab-skills-btn">
+              <ul class="list-two">
+                <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript, React.js</li>
+                <li><strong>Backend:</strong> Python, Django, Django REST Framework</li>
+                <li><strong>Database:</strong> PostgreSQL, Query optimization, Indexing</li>
+                <li><strong>Practices:</strong> Testing, Debugging, Agile/Scrum, CI basics</li>
+                <li><strong>Tools:</strong> VS Code, PyCharm, Git</li>
+              </ul>
+            </div>
+            <div id="tab-experience" class="tab-panel" role="tabpanel" aria-labelledby="tab-experience-btn">
+              <ul class="timeline">
+                <li>
+                  <span class="time">Aug 2024 – Jan 2025</span>
+                  <span class="role">Python Backend Developer Intern — Digital Lync</span>
+                  <p>Built CRM features in Django/PostgreSQL, designed REST APIs for a React frontend, optimized queries and implemented reporting.</p>
+                </li>
+              </ul>
+            </div>
+            <div id="tab-education" class="tab-panel" role="tabpanel" aria-labelledby="tab-education-btn">
+              <ul class="list-two">
+                <li><strong>B.Sc. Computer Science</strong> — ABN & PRR College of Science, Kovvur</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Services -->
+    <section id="services" class="section bg-subtle">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <div class="cards">
+          <article class="card">
+            <i class="fa-solid fa-code card-icon"></i>
+            <h3>Web Development</h3>
+            <p>Responsive sites and apps using HTML, CSS, JavaScript, and React integrated with Django backends.</p>
+          </article>
+          <article class="card">
+            <i class="fa-solid fa-plug card-icon"></i>
+            <h3>API Development</h3>
+            <p>RESTful APIs with Django REST Framework, auth, pagination, filtering, and documentation.</p>
+          </article>
+          <article class="card">
+            <i class="fa-solid fa-database card-icon"></i>
+            <h3>Database Design</h3>
+            <p>PostgreSQL modeling, indexing, performance tuning, and analytics/reporting queries.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects">
+          <article class="project">
+            <div class="project-body">
+              <h3>Skill Capital CRM</h3>
+              <p>Modular CRM in Django with role‑based access, pipelines, and reporting. Optimized PostgreSQL queries cut report times significantly.</p>
+              <ul class="tech">
+                <li>Django</li><li>DRF</li><li>PostgreSQL</li>
+              </ul>
+              <!-Replace # with your repo/demo links ->
+             
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-body">
+              <h3>Learning Management System</h3>
+              <p>Frontend in HTML/CSS/JS with Django views/models. Real‑time progress via REST calls and reusable components.</p>
+              <ul class="tech">
+                <li>HTML</li><li>CSS</li><li>JS</li><li>Django</li>
+              </ul>
+              
+            </div>
+          </article>
+        </div>
+      </div>
+    </section> 
+    <!-- Certifications -->
+    <section id="certs" class="section bg-subtle">
+      <div class="container">
+        <h2 class="section-title">Certifications</h2>
+        <div class="gallery">
+          <figure class="work">
+            <img src="images/one.jpeg" alt="Digital Lync Course Certificate" loading="lazy">
+            <figcaption>Python Full‑Stack Course</figcaption>
+          </figure>
+          <figure class="work">
+            <img src="images/three.jpeg" alt="Digital Lync Internship Certificate" loading="lazy">
+            <figcaption>Backend Python Internship</figcaption>
+          </figure>
+          <figure class="work">
+            <img src="images/two.jpeg" alt="DBMS Masterclass Certificate" loading="lazy">
+            <figcaption>DBMS Masterclass</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2 class="section-title">Contact</h2>
+          <p class="muted">I’m open to internships and junior roles. Let’s build something great.</p>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-location-dot"></i> Andhra Pradesh, India</li>
+            <li><i class="fa-solid fa-phone"></i> +91 6309340226</li>
+            <li><i class="fa-solid fa-envelope"></i> varu0041@gmail.com</li>
+          </ul>
+          <div class="social">
+            <!-- Add your real profile links -->
+            <a aria-label="GitHub" href="#"><i class="fa-brands fa-github"></i></a>
+            <a aria-label="LinkedIn" href="[linkedin.com](https://www.linkedin.com/in/vara-lakshmi-729131263)" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+            <a aria-label="Instagram" href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" action="[formsubmit.co](https://formsubmit.co/your@email.com)" method="POST">
+          <!-- Replace with your email in the action above or wire up backend -->
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_subject" value="New message from portfolio">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>Always be positive <i class="fa-regular fa-face-smile"></i> — © <span id="year"></span> Vara Lakshmi</p>
+    </div>
+  </footer>
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const primaryNav = document.getElementById('primaryNav');
+    navToggle.addEventListener('click', () => {
+      const open = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!open));
+      primaryNav.classList.toggle('open');
+    });
+    // Tabs
+    const tabs = document.querySelectorAll('.tab');
+    const panels = document.querySelectorAll('.tab-panel');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+        panels.forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
+        document.getElementById(tab.getAttribute('aria-controls')).classList.add('active');
+      });
+    });
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
